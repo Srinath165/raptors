@@ -1,0 +1,193 @@
+<!DOCTYPE html>  <html lang="en">  
+<head>  
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+    <title>RAPTORS | MIT Anna University Official Aeromodelling Club</title>  
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">  
+    <style>  
+        :root {  
+            --primary-bg: #050a10;  
+            --card-bg: #0d1624;  
+            --accent-cyan: #64ffda;  
+            --accent-orange: #f5a623;  
+            --text-main: #ccd6f6;  
+            --text-dim: #8892b0;  
+        }  body {  
+        font-family: 'Inter', 'Segoe UI', sans-serif;  
+        background-color: var(--primary-bg);  
+        color: var(--text-main);  
+        margin: 0;  
+        line-height: 1.6;  
+        scroll-behavior: smooth;  
+    }  
+
+    /* Navigation */  
+    nav {  
+        background: rgba(5, 10, 16, 0.95);  
+        padding: 1rem 5%;  
+        display: flex;  
+        justify-content: space-between;  
+        align-items: center;  
+        position: sticky;  
+        top: 0;  
+        z-index: 1000;  
+        border-bottom: 1px solid #1d2d50;  
+    }  
+    nav .logo { color: var(--accent-cyan); font-weight: 800; font-size: 1.5rem; }  
+    nav .links a { color: var(--text-main); text-decoration: none; margin-left: 25px; font-size: 0.9rem; text-transform: uppercase; transition: 0.3s; }  
+    nav .links a:hover { color: var(--accent-cyan); }  
+
+    /* Hero Section */  
+    header {  
+        height: 90vh;  
+        display: flex;  
+        flex-direction: column;  
+        justify-content: center;  
+        align-items: center;  
+        text-align: center;  
+        background: linear-gradient(to bottom, rgba(5, 10, 16, 0.6), var(--primary-bg)),  
+                    url('https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&q=80&w=2000'); /* High-tech aerospace feel */  
+        background-size: cover;  
+        padding: 0 20px;  
+    }  
+    .hero-badge { color: var(--accent-orange); font-weight: bold; letter-spacing: 3px; margin-bottom: 10px; }  
+    .hero-title { font-size: clamp(3rem, 10vw, 5rem); margin: 0; color: #fff; }  
+    .hero-tagline { font-size: 1.5rem; color: var(--accent-cyan); margin-bottom: 20px; font-style: italic; }  
+
+    .container { max-width: 1100px; margin: auto; padding: 5rem 2rem; }  
+    h2 { color: var(--accent-cyan); font-size: 2rem; border-bottom: 1px solid #233554; padding-bottom: 10px; margin-bottom: 30px; text-transform: uppercase; }  
+
+    /* General Content Styling */  
+    .intro-block { font-size: 1.1rem; color: var(--text-dim); margin-bottom: 40px; }  
+    .intro-block strong { color: var(--accent-orange); }  
+
+    /* Divisions Grid */  
+    .division-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2rem; }  
+    .division-card { background: var(--card-bg); padding: 2.5rem; border-radius: 8px; border: 1px solid #233554; transition: 0.3s; }  
+    .division-card:hover { border-color: var(--accent-cyan); transform: translateY(-5px); }  
+    .division-card i { font-size: 2.5rem; color: var(--accent-orange); margin-bottom: 1rem; }  
+    .division-card h3 { color: #fff; margin-top: 0; }  
+
+    /* Mission/Vision Box */  
+    .flex-box { display: flex; gap: 3rem; flex-wrap: wrap; margin-top: 40px; }  
+    .flex-item { flex: 1; min-width: 300px; background: #112240; padding: 2rem; border-radius: 4px; }  
+
+    /* Staff & Footer */  
+    .staff-info { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; background: #112240; padding: 2rem; border-radius: 8px; }  
+    footer { text-align: center; padding: 4rem 2rem; background: #020c1b; border-top: 1px solid var(--accent-cyan); }  
+
+    /* UI/UX Utility */  
+    .highlight { color: var(--accent-cyan); font-weight: bold; }  
+</style>
+
+</head>  
+<body>  <nav>  
+    <div class="logo">RAPTORS</div>  
+    <div class="links">  
+        <a href="#intro">About</a>  
+        <a href="#divisions">Divisions</a>  
+        <a href="#activity">Activities</a>  
+        <a href="#staff">Team</a>  
+    </div>  
+</nav>  
+
+<header>  
+    <div class="hero-badge">MADRAS INSTITUTE OF TECHNOLOGY</div>  
+    <h1 class="hero-title">RAPTORS CLUB</h1>  
+    <p class="hero-tagline">“Where Ideas Take Flight”</p>  
+    <p>Official Aero-Modelling Club | Founded: 2nd November 2022</p>  
+</header>  
+
+<div class="container">  
+      
+    <section id="intro">  
+        <h2>Introduction</h2>  
+        <div class="intro-block">  
+            An official aero-modelling club of <span class="highlight">MIT Campus, Anna University</span>. We’re a team of dreamers, builders, and flyers who believe engineering should move. From the hum of a propeller to the roar of a rocket, every design we create carries the same heartbeat curiosity, precision, and the joy of seeing something we built take to the skies.  
+        </div>  
+        <p>The club aims to provide hands-on experience, software training, and fosters innovation in aerospace engineering through design, building, and flight experiments, enhancing technical skills and practical knowledge in aeromodelling.</p>  
+    </section>  
+
+    <section id="philosophy">  
+        <div class="flex-box">  
+            <div class="flex-item">  
+                <h3>MISSION</h3>  
+                <p>The Raptors Club of MIT aims to connect theoretical knowledge with practical experience in aeromodelling through organised divisions in Rocketry, Fixed-Wing aircraft, and Multi-Copter systems. Our goal is to offer students immersive learning through workshops, competitions, and real-world projects. We foster technical skills in aerodynamics, propulsion, flight mechanics, and design using advanced tools and software, mentorship, and creative exploration in aerospace engineering.</p>  
+            </div>  
+            <div class="flex-item">  
+                <h3>VISION</h3>  
+                <p>To be a pioneering student-driven aeromodelling community that inspires innovation, cultivates technical excellence, and builds future leaders in aerospace by empowering hands-on learning, experimentation, and interdisciplinary collaboration.</p>  
+            </div>  
+        </div>  
+    </section>  
+
+    <section id="divisions" style="margin-top: 60px;">  
+        <h2>Our Specialized Divisions</h2>  
+        , ,   
+        <div class="division-grid">  
+            <div class="division-card">  
+                <i class="fas fa-plane-departure"></i>  
+                <h3>Fixed-Wing Division</h3>  
+                <p><strong>This is where flight begins.</strong> We design and build aircraft that balance elegance with engineering refining airfoils, experimenting with structures, and testing every surface until it’s perfect. Each flight isn’t just data it’s proof that imagination, when shaped by aerodynamics, truly flies.</p>  
+            </div>  
+            <div class="division-card">  
+                <i class="fas fa-fan"></i>  
+                <h3>Rotary-Wing Division</h3>  
+                <p><strong>Here, flight isn’t just forward it’s everywhere.</strong> The Rotary-Wing team dives deep into the world of drones and rotorcraft, mastering control systems, thrust balancing, and aerial dynamics. From smooth hovering to rapid maneuvers, we turn precision into art one rotor revolution at a time.</p>  
+            </div>  
+            <div class="division-card">  
+                <i class="fas fa-rocket"></i>  
+                <h3>Rocketry Division</h3>  
+                <p><strong>Where the sky stops, we begin.</strong> The Rocketry team explores propulsion, trajectory, and stability to build machines that climb beyond sight. Each countdown is a rush of science, teamwork, and raw wonder because when we launch, we don’t just test rockets… we test how far we can dream.</p>  
+            </div>  
+        </div>  
+    </section>  
+
+    <section id="activity" style="margin-top: 60px;">  
+        <h2>Club Activity</h2>  
+        <p>The Raptors Club of MIT is focused on hands-on training and innovation in aerospace engineering. We conduct <strong>weekly sessions</strong> on Fixed-Wing aircraft, Quadcopters, and Rockets, providing practical experience in design, electronics, and fabrication. The club also organizes seminars, workshops, and competitions to enhance technical skills and industry exposure.</p>  
+    </section>  
+
+    <section id="staff" style="margin-top: 60px;">  
+        <h2>Office Bearers</h2>  
+        <div class="staff-info">  
+            <div>  
+                <p class="highlight">Staff In Charge:</p>  
+                <p><strong>Dr. S. Suganyadevi</strong><br>Assistant Professor,<br>Dept. of Aerospace Engineering</p>  
+            </div>  
+            <div>  
+                <p class="highlight">Support Mentor:</p>  
+                <p><strong>Mr. E. Saravanan</strong><br>Teaching Fellow,<br>Dept. of Aerospace Engineering</p>  
+            </div>  
+        </div>  
+    </section>  
+
+</div>  
+
+<footer style="padding: 60px 20px; text-align: center; border-top: 1px solid var(--border); background: #020617;">
+    <p style="font-size: 1.8rem; color: var(--cyan); font-weight: bold; margin-bottom: 5px;"> RAPTORS_MIT</p>
+    <p style="max-width: 600px; margin: 0 auto 20px auto; color: var(--text-secondary); font-style: italic; font-size: 0.95rem;">
+        “Every design we create carries the same heartbeat curiosity, precision, and joy.”
+    </p>
+
+    <hr style="width: 60px; border: 0; border-top: 2px solid var(--orange); margin: 25px auto;">
+
+    <div class="social-links" style="display: flex; justify-content: center; gap: 25px; margin-bottom: 30px;">
+        <a href="https://www.instagram.com/your_handle" target="_blank" class="social-icon insta" aria-label="Instagram" style="text-decoration: none;">
+            <i class="fab fa-instagram" style="font-size: 1.6rem;"></i>
+        </a>
+        <a href="https://www.linkedin.com/company/your_page" target="_blank" class="social-icon linkedin" aria-label="LinkedIn" style="text-decoration: none;">
+            <i class="fab fa-linkedin-in" style="font-size: 1.6rem;"></i>
+        </a>
+    </div>
+
+    <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 10px;">
+        Empowering students to design, build, and fly. <span style="color: var(--cyan);">Where engineering moves.</span>
+    </p>
+    <p style="font-size: 0.75rem; opacity: 0.5; letter-spacing: 1px; text-transform: uppercase;">
+        &copy; 2025 THE RAPTORS CLUB | MIT CAMPUS, ANNA UNIVERSITY
+    </p>
+</footer>
+
+</body>  
+</html>.  
